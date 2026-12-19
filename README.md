@@ -1,68 +1,104 @@
-# How-generative-ai-works
-How Generative AI Works
+Generative AI & Prompt Engineering
 
-A Practical Exploration of Large Language Models, Prompts, and AI Hallucinations
+An Exploration of Large Language Models, AI Tools, and Effective Prompt Design
+
+Author: Sovana Pal
+Field: Computer Science & Technology
+Project Type: Personal Learning & Practical Exploration
+Technologies & Tools: ChatGPT, Google Gemini, Claude, Microsoft Word
+
+---
 
 About the Project
 
-This project explores the working principles of Generative Artificial Intelligence (Generative AI) and how AI chatbots understand prompts and generate responses.
+This project explores the fundamentals of Generative Artificial Intelligence and Prompt Engineering through practical experiments, comparative analysis, and structured documentation.
 
-As part of this project, I studied the basic concepts behind Large Language Models (LLMs), explored the meaning of prompts and AI hallucinations, and compared three popular AI tools: ChatGPT, Google Gemini, and Claude.
+The main purpose is to understand how AI chatbots generate responses, recognize their limitations, and learn how carefully designed prompts can improve the quality, relevance, and structure of AI-generated content.
 
-Rather than focusing only on theory, I also conducted practical experiments by asking the same questions to all three tools and observing how their responses differed.
+This project combines theoretical understanding with hands-on experimentation to develop practical knowledge of modern AI technologies.
 
 Project Objectives
 
-- Understand how Generative AI works.
-- Learn what a Large Language Model (LLM) is.
-- Understand the role of prompts in generating AI responses.
-- Explore AI hallucinations and why incorrect information can sound convincing.
-- Compare the capabilities and limitations of different AI chatbots.
-- Develop practical knowledge through direct testing and observation.
+- Understand the working principles of Generative AI and Large Language Models (LLMs).
+- Explore the capabilities and limitations of AI chatbots.
+- Compare different AI platforms through practical testing.
+- Understand prompt engineering techniques.
+- Experiment with prompt improvement and response evaluation.
+- Develop critical thinking and analytical skills when working with AI-generated information.
 
-AI Tools Explored
+Project Modules
 
-AI Tool| Main Focus
-ChatGPT| Conversational responses and explanations
-Google Gemini| Information generation and explanations
-Claude| Detailed, structured responses
+01. Understanding Generative AI
 
-Practical Experiment
+Explored how Generative AI works, including:
 
-I used the same three questions with ChatGPT, Gemini, and Claude to make the comparison more meaningful.
+- Large Language Models (LLMs)
+- Prompts and prompt processing
+- AI-generated responses
+- AI hallucinations and limitations
+- Comparison of ChatGPT, Gemini, and Claude
 
-The experiments focused on:
+Documentation: "How_Generative_AI_Works_Report.docx"
 
-1. Explaining Generative AI through an everyday example.
-2. Understanding how an LLM generates responses from a user's prompt.
-3. Exploring whether AI chatbots can provide incorrect information while sounding confident.
+02. Prompt Engineering & Optimization
 
-I observed differences in their explanations, examples, response styles, and approaches to describing limitations.
+Explored how different prompting techniques influence AI-generated responses.
 
-Key Learnings
+Five techniques studied:
 
-Through this project, I gained a better understanding of:
+1. Giving a Role
+2. Giving Context
+3. Giving Examples
+4. Asking for a Specific Format
+5. Asking for Step-by-Step Explanations
 
-- How AI models learn patterns from large amounts of data.
-- How prompts guide AI-generated responses.
-- Why AI-generated information should be checked before being trusted.
-- How different AI tools can respond differently to the same question.
-- The importance of using AI responsibly and critically.
+Practical Experiment: Started with a basic marketing prompt and progressively improved it using additional instructions. Compared the resulting responses based on usefulness, relevance, and length.
 
-Project Report
+Documentation: "Week_2_Write_Better_Prompts_Report.docx"
 
-The complete report includes:
+Tools & Platforms
 
-- Fundamental concepts of Generative AI.
-- A comparison of three AI tools.
-- Results from all nine practical tests.
-- Screenshots of the responses.
-- Observations and conclusions.
+Tool| Purpose
+ChatGPT| AI interaction and prompt experiments
+Google Gemini| Comparative AI exploration
+Claude| Comparative AI exploration
+Microsoft Word| Technical documentation
 
-Report File: "How_Generative_AI_Works_Report.docx"
+Key Learning Outcomes
 
-Learning Outcome
+- Developed an understanding of Generative AI fundamentals.
+- Gained practical experience interacting with multiple AI platforms.
+- Learned to design clear, structured, and context-aware prompts.
+- Improved analytical skills through response comparison.
+- Understood the importance of verifying AI-generated information.
+- Developed technical documentation and reporting skills.
 
-This project helped me connect theoretical concepts with practical AI tool usage. It also improved my ability to compare AI-generated responses, identify possible limitations, and understand the importance of verifying information.
+Repository Structure
 
-Project completed as part of my learning journey in Generative AI.
+Generative_AI_And_Prompt_Engineering/
+│
+├── README.md
+├── How_Generative_AI_Works_Report.docx
+└── Week_2_Write_Better_Prompts_Report.docx
+
+Project Status
+
+Ongoing Development
+
+This repository will continue to document my learning, experiments, observations, and practical exploration of Generative AI and Prompt Engineering.
+
+Author
+
+Sovana Pal
+Computer Science & Technology Student
+Aspiring Software Developer | Generative AI Enthusiast
+
+GitHub: "@sovanapal" (https://github.com/sovanapal)
+
+---
+
+Developed, researched, and documented by Sovana Pal.
+
+Learning continuously. Experimenting practically. Building knowledge through technology.
+
+© 2026 Sovana Pal.
